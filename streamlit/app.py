@@ -166,7 +166,7 @@ def home_page():
 
 def model_analysis_page():
     """Halaman Analisis Performa Model."""
-    st.title("📊 Hasil Analsis Model")
+    st.title("📊 Hasil Analisis Model")
     st.markdown("""
     Halaman ini menampilkan **perbandingan performa model** berdasarkan:
     - Efektivitas: Precision, Recall, F1-Score, Accuracy  
@@ -411,12 +411,12 @@ def model_analysis_page():
     st.markdown("""
     #### **🔥 Model Terbaik: IndoBERT**
     Berdasarkan perbandingan keseluruhan metrik efektivitas, **Model IndoBERT menjadi model terbaik** dengan hasil:
-    - **F1-Score: 0.75**
-    - **Akurasi: 0.75**
+    - **F1-Score: 0.84**
+    - **Akurasi: 0.84**
 
     Disusul oleh **DistilBERT** pada peringkat kedua dengan hasil:
-    - **F1-Score: 0.72**
-    - **Akurasi: 0.72**
+    - **F1-Score: 0.77**
+    - **Akurasi: 0.77**
 
     Meskipun berada di posisi kedua secara efektivitas, **DistilBERT unggul dalam aspek efisiensi** (latensi lebih rendah & throughput lebih tinggi). 
     Namun, **selisih efisiensinya tidak terlalu jauh dibandingkan IndoBERT**, sehingga keduanya tetap kompetitif untuk penggunaan skala besar.
